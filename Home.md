@@ -3,7 +3,7 @@
 ### Project Description:
 
 ### Team Members
-![https://github.com/user/repo/wiki/image.png]("C:\Users\9133n\OneDrive\Documents\Git_dp.jpg")
+["C:\Users\9133n\OneDrive\Documents\Git_dp.jpg"](https://github.com/user/repo/wiki/image.png)
 Nikhil D
 nd06643n@pace.edu
 nikhilesward13@gmail.com
