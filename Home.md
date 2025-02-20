@@ -1,9 +1,6 @@
 # Pace University Capstone Project Team 10
 # **SmartPrompt AI: Smarter Queries, Sharper Answers**
 ## **Overview**
-_SmartPrompt # Pace University Capstone Project Team 10
-# **SmartPrompt AI: Smarter Queries, Sharper Answers**
-## **Overview**
 _SmartPrompt AI_ is an advanced search platfrom to improve the user interaction with ChatGPT. Instead of generating direct responses our system elevates the user experience by refining the user prompts and filtering answers through three structured stages. Our platfrom aims to provide more precise and contextual results aiding the user in learning what they are searching instead of spoon feeding the answers. 
 
 ## Team Members
