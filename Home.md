@@ -3,6 +3,8 @@
 ### Project Description:
 
 ## Team Members
+![Git_dp](https://github.com/user-attachments/assets/aadf70c3-0784-4171-9b4d-49550ee40565)
+
 | Member Picture | Description | Member Picture | Description |
 |---------|------------|---------|------------|
 | <img src="![Git_dp](https://github.com/user-attachments/assets/aadf70c3-0784-4171-9b4d-49550ee40565)" width="100" height="100"> | **Nikhil D** <br> AI & Backend Engineer <br> nd06643n@pace.edu <br> nikhileswad13@gmail.com. | <img src="![](https://github.com/user-attachments/assets/718ee211-e20d-440e-a729-aa640eeb164d)" width="100" height="100"> | **Nandini Vadlamudi** <br> Full-Stack Developer <br> nv15014n@pace.edu <br> nandinivadlamudi98@gmail.com . |
