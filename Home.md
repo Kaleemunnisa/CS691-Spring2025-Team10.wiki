@@ -3,8 +3,11 @@
 ### Project Description:
 
 ## Team Members
+| ![Git_dp]([https://github.com/user-attachments/assets/96dbb692-3255-4f9a-930e-ef77cc924d61](https://github.com/user/repo/wiki/image.png)) | Image 2 | Image 3 |
+|---------|---------|---------|
+| <img src="https://github.com/user-attachments/assets/96dbb692-3255-4f9a-930e-ef77cc924d61" width="100" height="100"> | <img src="URL2" width="100" height="100"> | <img src="URL3" width="100" height="100"> |
+
 -------
-### ![Git_dp](https://github.com/user-attachments/assets/96dbb692-3255-4f9a-930e-ef77cc924d61)  
 ### Nikhil D
 ### nd06643n@pace.edu
 ### nikhilesward13@gmail.com
