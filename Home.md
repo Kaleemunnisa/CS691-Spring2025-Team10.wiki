@@ -25,6 +25,8 @@ Redis caching for performance
 
 ### **Frontend**
 Rect.js
+![WhatsApp Image 2025-02-20 at 10 57 22_c42cb91b](https://github.com/user-attachments/assets/d904d019-c666-416e-9b56-5ca91f9242cc)
+
 Bootstrap
 Interactive search UI
 
