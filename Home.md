@@ -7,7 +7,7 @@ _SmartPrompt AI_ is an advanced search platfrom to improve the user interaction 
   <table> 
     <tr> 
     <td align="center">
-        <img src="https://github.com/user-attachments/assets/44d1a551-91da-4b33-aa1d-ee3290ddd686" width="200" height="300"><br> 
+        <img src="https://github.com/user-attachments/assets/44d1a551-91da-4b33-aa1d-ee3290ddd686" width="200" height="280"><br> 
         <b>Amulya Thatha</b><br> 
         Frontend Developer & QA Engineer <br> 
         <a href="mailto:AT65325N@pace.edu">AT65325N@pace.edu</a><br> 
