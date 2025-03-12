@@ -77,6 +77,13 @@ All the present day voice translation tools available in the market often lose t
 ### **4. Model Deployment**
 * Upload trained models to Hugging face
 * API integration with backend
+## **WorkFlow**
+1. User speaks into the microphone  
+2. Audio is recorded and sent to backend  
+3. STT model transcribes the speech to text  
+4. MT model translates the text to another language  
+5. TTS model generates the translated voice while preserving the emotion  
+6. Translated speech is played back to the user.
 
 ## **Project Setup**
 **1. Clone the Repository** 
