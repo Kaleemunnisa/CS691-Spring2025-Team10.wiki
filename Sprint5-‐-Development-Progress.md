@@ -10,7 +10,7 @@ Major focus of this sprint is enhancing the frontend user experience, refine the
 5. Develop the backend structure inorder to store the STT results.
 
 ## **Progress Summary**
-### **Speech-to-text Refinement **
+## **Speech-to-text Refinement **
 * Whisper model further tested with all the languages supported.
 * Preprocessing audio samples scripted in colab.
 * Output from STT cleaned and ready to be passed to MT. 
