@@ -22,26 +22,40 @@ Gathering, preparing, and organising the necessary datasets for the Speech-to-Te
 * Large dataset files were compressed to improve upload speed and storage capacity.
 
 * Google Drive's organised datasets are as follows:
-/Datasets/
-   /STT/
-      /English/
-      /French/
-      /Spanish/
-      /German/
-   /MT/
-      /English-French/
-      /English-Spanish/
-      /English-German/
-   /TTS/
-      /English/
-      /French/
-      /Spanish/
-      /German/
+
+Datasets/  
+
+├── STT/  
+│ ├── English/  
+│ ├── French/  
+│ ├── Spanish/  
+│ └── German/   
+
+├── MT/  
+│ ├── English-French/  
+│ ├── English-Spanish/  
+│ └── English-German/  
+  
+└── TTS/  
+├── English/    
+├── French/  
+├── Spanish/  
+└── German/  
+* Total uploaded dataset size: ~95GB.
 
 ### **Environment setup**
-* Created Google colab notebooks for preprocessing and previewing the datasets.
-* Linked Googel drive with colab for continous access to audio/text data.
-* Installed required packages for audio preprocessing.
+* Google Colab notebooks were made specifically for:
 
+  * Listening to or reading samples
+
+  *  Simple preprocessing scripts (normalisation, resampling, etc.)
+
+  *  Parsing metadata
+* To enable persistent access across sessions, Google Drive was linked in Colab using the google.colab import drive.
+* Installed necessary Python packages in Colab:
+```
+pip install librosa transformers datasets torchaudio pandas
+```
+* confirmed that each dataset's random sample could be loaded and viewed in Colab.
 
 
