@@ -1,17 +1,43 @@
 # Sprint3 - Dataset Procurement and Environment setup
 ## Overview
-This sprints goal is to collect, prepare and organize the required datasets for STT, MT and TTS modules. Also focused on settin up the storage environment needed for future model training and experimentation using google colab, firebase and cloud storage. 
+Gathering, preparing, and organising the necessary datasets for the Speech-to-Text (STT), Machine Translation (MT), and Text-to-Speech (TTS) modules is the aim of this sprint. As part of the process, Google Colab, Google Drive, Firebase, and cloud storage technologies will be used to set up the cloud infrastructure to handle big datasets for upcoming model training and experimentation.
+
 ## **Sprint Goals**
-1. Identify and source the open-source datasets for STT,MT and TTS models.
-2. Create a clean folder structure for datasets inorder for future model training and preprocessing.
-3. Set up the evinronment in google drive, colab for handling these large datasets.
-4. Prepare data for multilingual processing in English, French, spanish and German. 
+1. Find and obtain open-source datasets that are appropriate for multilingual STT, MT, and TTS (German, English, French, and Spanish).
+2. To store and classify datasets for seamless incorporation into preprocessing and model pipelines, use a neat and orderly folder structure.
+3. Integrate Google Drive and Colab to provide quick access to data and scalable storage.
+4. Get the datasets ready for workflows including multilingual processing.
 
 ## **Progress Summary**
 ### **Dataset procurement and organization**
-* Downloaded and verified the open-source datasets
-* Compressed and categorized datasets into folder.
-* Uploaded datasets(approx 95GB) to google drive with subfolder organization.
+* collected and downloaded data from publically accessible sources for:
+
+  * STT: LibriSpeech, Common Voice
+
+  * MT: Multi30k, Tatoeba, OPUS
+
+  * TTS: MBROLA, CSS10, LJSpeech
+* Dataset integrity was confirmed (checksums, format validation).
+
+* Large dataset files were compressed to improve upload speed and storage capacity.
+
+* Google Drive's organised datasets are as follows:
+/Datasets/
+   /STT/
+      /English/
+      /French/
+      /Spanish/
+      /German/
+   /MT/
+      /English-French/
+      /English-Spanish/
+      /English-German/
+   /TTS/
+      /English/
+      /French/
+      /Spanish/
+      /German/
+
 ### **Environment setup**
 * Created Google colab notebooks for preprocessing and previewing the datasets.
 * Linked Googel drive with colab for continous access to audio/text data.
