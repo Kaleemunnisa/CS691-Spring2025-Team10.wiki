@@ -55,6 +55,12 @@ def translate_text(text):
     encoded = tokenizer(text, return_tensors="pt")
     generated = model.generate(**encoded)
     return tokenizer.decode(generated[0], skip_special_tokens=True)
+```
+## Next Steps
+- To show previous transcriptions and translations from the `transcriptions` database, implement a **"Translation History" page**.
+- To improve loading, remove any unnecessary or duplicate **CSS and JavaScript files**.
+- user feedback by streamlining error handling across backend routes.
+- Provide maintainers with documentation of the entire API and backend route structure.
 
 
 
